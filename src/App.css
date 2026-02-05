@@ -1,0 +1,10 @@
+/* Main App container styling */
+.App {
+  text-align: center; /* Center align text */
+  background-color: #68b64b6e; /* Set background color with transparency */
+}
+
+/* Heading 1 styling */
+h1 {
+  color: #282c34; /* Dark color for the title */
+}
